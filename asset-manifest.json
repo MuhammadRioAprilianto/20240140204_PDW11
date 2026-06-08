@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/20240140204_PDW11/static/css/main.3b71cc2a.css",
+    "main.js": "/20240140204_PDW11/static/js/main.47a93a6a.js",
+    "static/js/453.cda9a4c8.chunk.js": "/20240140204_PDW11/static/js/453.cda9a4c8.chunk.js",
+    "static/media/logo-ipm.png": "/20240140204_PDW11/static/media/logo-ipm.cfe4d3ef4dca077930fa.png",
+    "index.html": "/20240140204_PDW11/index.html",
+    "main.3b71cc2a.css.map": "/20240140204_PDW11/static/css/main.3b71cc2a.css.map",
+    "main.47a93a6a.js.map": "/20240140204_PDW11/static/js/main.47a93a6a.js.map",
+    "453.cda9a4c8.chunk.js.map": "/20240140204_PDW11/static/js/453.cda9a4c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.47a93a6a.js"
+  ]
+}
